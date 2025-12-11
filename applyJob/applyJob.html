@@ -10,11 +10,11 @@
   <body>
     <div id="header"></div>
     <!-- Load the header.css -->
-<link rel="stylesheet" href="header.css">
+<link rel="stylesheet" href="../header+nav/header.css">
 
 
 <script>
-  fetch("header.html")
+  fetch("../header+nav/header.html")
     .then(res => res.text())
     .then(data => {
       document.getElementById("header").innerHTML = data;
@@ -56,9 +56,9 @@
         </div>
       </section>
     <div>
-      <a class="button" href="index.html">Prev</a>
+      <a class="button" href="../index.html">Prev</a>
     
-      <a class="button" href="jobPosition.html">Next</a>
+      <a class="button" href="../jobPosition/jobPosition.html">Next</a>
       </div>
     </main>
   </body>
