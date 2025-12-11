@@ -6,10 +6,20 @@
     <title>Document</title>
 </head>
 <body>
-    
-     <header>
-      <h1> Job Applied </h1>
+    <div id="header"></div>
 
+<!-- Load the header.css -->
+<link rel="stylesheet" href="header.css">
+
+<script>
+  fetch("header.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("header").innerHTML = data;
+    });
+</script>
+     <header>
+      <h1 style="display: flex;align-items: center;justify-content: center; margin-top: 3vh;"> Job Applied </h1>
     </header>
 </body>
 </html>

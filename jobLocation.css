@@ -1,8 +1,8 @@
 .steps {
   display: flex;
   justify-content: center;
-  gap: 50px;
-  margin: 20px 0 40px 0;
+  gap: 7vw;
+  margin: 3vh 0 5vh 0;
   font-family: Arial;
   font-size: 18px;
 }
@@ -11,12 +11,12 @@
   color: #9a9a9a;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 0.5vw;
 }
 
 .step span {
-  width: 28px;
-  height: 28px;
+  width: 2vw;
+  height: 3vh;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -41,7 +41,7 @@ main {
 }
 
 main > * {
-  margin-bottom: 20px;
+  margin-bottom: 3vh;
 }
 
 
@@ -49,10 +49,10 @@ main > * {
 .job-location {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 3vh;
   border: 1px solid #dadada;
   border-radius: 10px;
-  padding: 20px;
+  padding: 2.5vh;
   width: 90%;
   max-width: 800px;
 }
