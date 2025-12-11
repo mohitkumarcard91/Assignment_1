@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="personalDetails.css">
+    <title>Personal Details</title>
+</head>
+<body>
+  
+    <div id="header"></div>
+    <!-- Load the header.css -->
+<link rel="stylesheet" href="header.css">
+
+
+<script>
+  fetch("header.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("header").innerHTML = data;
+    });
+</script>
+     <header class="steps">
+      <div class="step completed"><span>✔</span> Job location</div>
+
+      <div class="step completed"><span>✔</span> Job position</div>
+
+      <div class="step active"><span>3</span> Personal details</div>
+    </header>
+
+    <main>
+      <section class="job-location">
+    <label class="location-label">Location:</label>
+
+    <input type="text" id="myInput" value="London, Leeds" readonly />
+
+    <span class="tick">✔</span>
+      </section>
+
+      <section class="job-position">
+            <label class="position-label">Roles: </label>
+            <input type="text" id="myInput" value="Default text" readonly />
+            <span class="tick">✔</span>
+      </section>
+
+      <section class="user-name"> 
+            <label>Name:</label>
+            <input type="text" placeholder="e.g. Mohit">
+      </section>
+
+      <section class="user-phone">
+            <label>Phone:</label>
+            <input type="phone" placeholder="e.g. 1234567890">
+      </section>
+
+     <section class="user-certification"> 
+  <div class="certification-label">
+    <label>Certification</label>
+    <p>(optional)</p>
+  </div>
+
+  <div class="image-label">
+    <input type="file" id="myfile" name="myfile" class="file-input">
+    <label for="myfile" class="file-label">
+      <u>Click to Upload</u> or drag and drop
+    </label>
+  </div>
+</section>
+<a class="button" href="final.html">next</a>
+    </main>
+</body>
+</html>

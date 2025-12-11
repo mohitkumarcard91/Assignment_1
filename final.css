@@ -1,0 +1,54 @@
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 20px 0 40px 0;
+  font-family: Arial;
+  font-size: 18px;
+}
+
+.step {
+  color: #9a9a9a;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.step span {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #ccc;
+  color: white;
+  font-weight: bold;
+}
+
+.step.completed{
+  color: #333;
+}
+.step.completed span{
+background: yellow;
+color: #333;
+}
+
+.final-page{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.page-heading{
+    font-size: 40px;
+    font-weight: bold;
+}
+.page-subheading{
+    margin-top: -10px;
+     color: #9a9a9a;
+    font-size: 40px;
+}
